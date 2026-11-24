@@ -5,4 +5,6 @@ public class TitleNormalizer {
     public static String normalize(String gameName) {
         return gameName.trim();
     }
+
+    public static String spaces(String gameName) { return gameName.replaceAll("\\s+", " "); }
 }
