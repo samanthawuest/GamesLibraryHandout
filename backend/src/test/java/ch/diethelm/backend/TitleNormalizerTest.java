@@ -11,8 +11,9 @@ class TitleNormalizerTest {
     }
 
     @Test
-    void normalize_collapsesMultipleSpaces() { assertEquals( "The Legend of Zelda", TitleNormalizer.spaces("The Legend  of Zelda"));
+    void normalize_collapsesMultipleSpaces() { assertEquals( "The Legend of Zelda", TitleNormalizer.spaces("The Legend  of Zelda")); }
 
-    }
+    @Test
+    void normalize_capitalisesFirstLetter() { assertEquals("Zelda", TitleNormalizer.firstLetter("zelda")); }
 
 }
