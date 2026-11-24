@@ -9,7 +9,8 @@ public class TitleNormalizer {
     public static String spaces(String gameName) { return gameName.replaceAll("\\s+", " "); }
 
 
-    public static String firstLetter(String zelda) {
-        return null;
+    public static String firstLetter(String gameName) {
+        return gameName.substring(0, 1)
+                .toUpperCase() + gameName.substring(1);
     }
 }
