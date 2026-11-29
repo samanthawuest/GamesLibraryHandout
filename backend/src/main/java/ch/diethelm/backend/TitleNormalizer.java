@@ -3,9 +3,10 @@ package ch.diethelm.backend;
 public class TitleNormalizer {
 
     public static String normalize(String gameName) {
+    if (gameName == null || gameName.isBlank()) {
+        throw new IllegalArgumentException();
+    }
     String title = gameName.trim().replaceAll("\\s+", " ");
     return Character.toUpperCase(title.charAt(0)) + title.substring(1);
-    //idk if that was intended by the Aufgabe but if we just use toUpperCase it either returns the entire
-        // string as Caps or only the first letter lol
     }
 }
