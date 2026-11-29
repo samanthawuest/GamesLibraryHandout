@@ -15,5 +15,4 @@ class TitleNormalizerTest {
 
     @Test
     void normalize_capitalisesFirstLetter() { assertEquals("Zelda", TitleNormalizer.firstLetter("zelda")); }
-
 }
