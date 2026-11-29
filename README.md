@@ -255,4 +255,4 @@ Reicht folgende Artefakte ein (z. B. als Pull Request oder Zip):
 
 ---
 
-*
+Grüne Pipeline: ![img.png](img.png)
