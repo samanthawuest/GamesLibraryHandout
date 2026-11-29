@@ -1,3 +1,5 @@
+![CI](https://github.com/samanthawuest/GamesLibraryHandout/actions/workflows/ci.yml/badge.svg?branch=main)
+
 # Auftrag: Testing der GamesLibrary-Applikation
 
 ## Ausgangslage
@@ -253,4 +255,4 @@ Reicht folgende Artefakte ein (z. B. als Pull Request oder Zip):
 
 ---
 
-*
+Grüne Pipeline: ![img.png](img.png)
