@@ -37,7 +37,7 @@ class GameControllerTest {
         mockMvc.perform(get("/api/games"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.length()").value(2))
-                .andExpect(jsonPath("$[0].title").value("PlaceholderTitel"));
+                .andExpect(jsonPath("$[0].title").value("Silksong"));
     }
 
     @Test
